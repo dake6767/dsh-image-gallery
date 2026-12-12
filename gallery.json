@@ -1,5 +1,5 @@
 {
-  "totalCases": 15,
+  "totalCases": 21,
   "cases": [
     {
       "id": "nb3-apple-hero",
@@ -526,6 +526,227 @@
       "verified": true,
       "published": true,
       "featured": true
+    },
+    {
+      "id": "nb3-ticket",
+      "title": "一日字匠 · 可编辑体验券",
+      "category": "信息设计",
+      "styles": [
+        "版画",
+        "双色套印"
+      ],
+      "scenes": [
+        "信息设计"
+      ],
+      "topics": [
+        "Nano Banana 3",
+        "第二辑"
+      ],
+      "tags": [
+        "活字印刷",
+        "票券",
+        "可编辑文字",
+        "改日期",
+        "SVG"
+      ],
+      "prompt": "4:5 竖版，设计一张独立书店的活字印刷体验券。奶油色粗纸，墨蓝和朱红双色套印。上半部是一只手拿着木活字的版画插图，右边压一条红色竖线。下半部留出清晰的信息区。大标题「一日字匠」，下面独立排「06 月 12 日」「下午场」「¥58」，最下方有一条齿孔撕线。让标题、日期、场次、价格各用独立的 SVG text 元素，文字后方保留干净纸纹，留出改成三位数价格的空间。只出现上述四段文字。",
+      "author": "DSH 整理 · 灵感来自 @xiaoerzhan",
+      "sourceUrl": "https://github.com/dake6767/dsh-image-gallery/blob/main/vol-2.md#nb3-ticket",
+      "usage": "画廊展示 PNG 预览。点「查看来源」下载分层 SVG，标题、日期、场次和价格可分别修改。复现时选「分层海报 SVG」。",
+      "image": "images/nb3-ticket.png",
+      "recommended": [
+        "gemini-nano-banana-3"
+      ],
+      "verified": true,
+      "published": true,
+      "featured": true,
+      "weight": 150,
+      "imageRevision": "19535c7b9b2d53be",
+      "model": "gemini-nano-banana-3"
+    },
+    {
+      "id": "nb3-wind-chime",
+      "title": "玻璃风铃 · 透明底贴图",
+      "category": "素材",
+      "styles": [
+        "静物",
+        "玻璃"
+      ],
+      "scenes": [
+        "素材"
+      ],
+      "topics": [
+        "Nano Banana 3",
+        "第二辑"
+      ],
+      "tags": [
+        "透明背景",
+        "风铃",
+        "贴纸",
+        "透明 PNG"
+      ],
+      "prompt": "3:4 竖版透明 PNG。单独一只手工吹制的淡青色玻璃风铃，薄壁玻璃上有两道弧形高光和稀疏气泡，里面的细铜铃舌透过玻璃可见。下方垂一条不透明的朱红色纸签。顶端挂绳和纸签完整入画，四边留白。玻璃中央半透明，边缘反光明亮，纸签保持实色，风铃外部完全透明。不画背景、棋盘格、投影和文字。",
+      "author": "DSH 整理 · 灵感来自 @xiaoerzhan",
+      "sourceUrl": "https://github.com/dake6767/dsh-image-gallery/blob/main/vol-2.md#nb3-wind-chime",
+      "usage": "点「用同款」后选择透明背景。换成条纹底检查边缘。两版实测均仅外部透明，玻璃中央不透。",
+      "image": "images/nb3-wind-chime.png",
+      "recommended": [
+        "gemini-nano-banana-3"
+      ],
+      "verified": true,
+      "published": true,
+      "featured": true,
+      "weight": 78,
+      "imageRevision": "a022881e03b247cb",
+      "model": "gemini-nano-banana-3"
+    },
+    {
+      "id": "nb3-submarine",
+      "title": "深海观察站 · 三层景深",
+      "category": "场景",
+      "styles": [
+        "复古",
+        "科学插画"
+      ],
+      "scenes": [
+        "场景"
+      ],
+      "topics": [
+        "Nano Banana 3",
+        "第二辑"
+      ],
+      "tags": [
+        "海藻",
+        "潜艇",
+        "光束",
+        "拆素材",
+        "景深"
+      ],
+      "prompt": "16:9 横幅，复古自然科学插画。远景是由明到暗的蓝色海水和从水面倾斜照下的光束，中景是一艘橙黄色双人潜水艇，轮廓简洁，舷窗清楚。前景左下角伸出深墨绿扇形海藻，遮住潜水艇尾部约六分之一。右上方留出一大片空水域。三段景深的明度明显不同，海藻、艇身和光束边缘清楚。无标题，无边框。",
+      "author": "DSH 整理 · 灵感来自 @xiaoerzhan",
+      "sourceUrl": "https://github.com/dake6767/dsh-image-gallery/blob/main/vol-2.md#nb3-submarine",
+      "usage": "这是完整插画。放到画布后可尝试「拆图层 → 拆素材」，将海藻、潜艇、海水分开，移动海藻检查艇尾。",
+      "image": "images/nb3-submarine.jpg",
+      "recommended": [
+        "gemini-nano-banana-3"
+      ],
+      "verified": true,
+      "published": true,
+      "featured": true,
+      "weight": 112,
+      "imageRevision": "3bcc6088e682093f",
+      "model": "gemini-nano-banana-3"
+    },
+    {
+      "id": "nb3-station-florist",
+      "title": "旧站花店 · 固定机位三步改造",
+      "category": "场景",
+      "styles": [
+        "室内摄影",
+        "自然光"
+      ],
+      "scenes": [
+        "场景"
+      ],
+      "topics": [
+        "Nano Banana 3",
+        "第二辑"
+      ],
+      "tags": [
+        "旧车站",
+        "花店",
+        "多轮编辑",
+        "固定机位",
+        "局部改造"
+      ],
+      "prompt": "只在右侧绿柱脚边摆三个高度不同的镀锌花桶，分别插白色马蹄莲、橙色郁金香和尤加利叶。保留原来的光线、镜头、门窗、柱子、地砖、包花台和纸卷。",
+      "author": "DSH 整理 · 灵感来自 @xiaoerzhan",
+      "sourceUrl": "https://github.com/dake6767/dsh-image-gallery/blob/main/vol-2.md#nb3-station-florist",
+      "usage": "点「查看来源」获取空车站和包花台两张底图。这里是第三步提示词，请用带包花台的图作参考，再加花桶。对照三扇拱窗和绿柱的位置。",
+      "image": "images/nb3-station-florist.jpg",
+      "recommended": [
+        "gemini-nano-banana-3"
+      ],
+      "verified": true,
+      "published": true,
+      "featured": true,
+      "weight": 145,
+      "imageRevision": "6616e741404b2c3c",
+      "model": "gemini-nano-banana-3"
+    },
+    {
+      "id": "nb3-lantern-blue",
+      "title": "入夜以后 · 灯座局部换色",
+      "category": "电商",
+      "styles": [
+        "复古",
+        "孔版印刷"
+      ],
+      "scenes": [
+        "电商"
+      ],
+      "topics": [
+        "Nano Banana 3",
+        "第二辑"
+      ],
+      "tags": [
+        "露营灯",
+        "票根",
+        "局部重绘",
+        "遮罩",
+        "换色"
+      ],
+      "prompt": "只把圈内露营灯底座的橙红油墨改为湖蓝色。沿用原有网点密度、深色描边、磨损和高光。保持灯罩亮度、森林、纸纹、票根、价格和下方三枚图标原样。",
+      "author": "DSH 整理 · 灵感来自 @xiaoerzhan",
+      "sourceUrl": "https://github.com/dake6767/dsh-image-gallery/blob/main/vol-2.md#nb3-lantern-blue",
+      "usage": "使用第一辑「露营灯与票根价签」作底图，圈住金属底座再局部重绘。点「查看来源」可对照原图和遮罩。遮罩外有轻微像素变化。",
+      "image": "images/nb3-lantern-blue.png",
+      "recommended": [
+        "gemini-nano-banana-3"
+      ],
+      "verified": true,
+      "published": true,
+      "featured": true,
+      "weight": 140,
+      "imageRevision": "abe9c836ff2f40eb",
+      "model": "gemini-nano-banana-3"
+    },
+    {
+      "id": "nb3-fig-sign",
+      "title": "夏末庭院 · 从包装到店招",
+      "category": "品牌",
+      "styles": [
+        "街景摄影",
+        "搪瓷"
+      ],
+      "scenes": [
+        "品牌"
+      ],
+      "topics": [
+        "Nano Banana 3",
+        "第二辑"
+      ],
+      "tags": [
+        "无花果",
+        "香氛",
+        "品牌延展",
+        "店招",
+        "封口贴"
+      ],
+      "prompt": "16:9 横版街景摄影。提取参考图纸盒上的深靛蓝五裂叶作为唯一标志，保持叶脉缺口、五个叶尖和长宽比。将标志制成白色石灰墙上的立体搪瓷店招，右侧平排中文「夏末庭院」。清晨侧光，在墙面留下轻薄投影。只出现标志和指定中文，不展示包装样品。",
+      "author": "DSH 整理 · 灵感来自 @xiaoerzhan",
+      "sourceUrl": "https://github.com/dake6767/dsh-image-gallery/blob/main/vol-2.md#nb3-fig-sign",
+      "usage": "先添加第一辑「无花果香氛品牌板」作为参考图。点「查看来源」可对照店招、封口贴和原标志。叶形有细微差异，定稿请复用原标志。",
+      "image": "images/nb3-fig-sign.jpg",
+      "recommended": [
+        "gemini-nano-banana-3"
+      ],
+      "verified": true,
+      "published": true,
+      "featured": true,
+      "weight": 125,
+      "imageRevision": "153c445e7c26e0c3",
+      "model": "gemini-nano-banana-3"
     }
   ],
   "variants": []
